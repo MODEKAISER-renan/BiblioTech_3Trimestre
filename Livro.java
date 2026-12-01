@@ -12,6 +12,16 @@ public class Livro{
     private String autor;
     private int ano;
     private boolean disponivel;
+    private String capa;
+
+    public String getCapa() {
+        return capa;
+    }
+
+    public void setCapa(String capa) {
+        this.capa = capa;
+    }
+    
 
     public Livro(int id,String titulo, String autor, int ano){
         this.id = id;
